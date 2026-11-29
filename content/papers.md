@@ -50,20 +50,27 @@ hidemeta: true
 ## Working papers
 
 <div style="margin:0 0 1.25rem 0;">
-<strong>Overprecision and subjectively rational inattention</strong><br>
+<strong>▶&nbsp; Overprecision and subjectively rational inattention</strong><br>
 <small>(with <a href="https://sites.google.com/site/cirilboschrosa/">Ciril Bosch-Rosa</a>, and <a href="http://bkassner.eu/">Bernhard Kassner</a>)</small><br>
 <small>(R&amp;R at <em>JPE Micro</em>)</small><br>
 <small><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5228810" style="color:#0000FF !important; text-decoration-color:#0000FF !important;">WP</a> · <a href="https://aspredicted.org/59bm-mzhz.pdf" style="color:#0000FF !important; text-decoration-color:#0000FF !important;">PAP</a> · <a href="https://www.linkedin.com/posts/berlin-school-of-economics_when-confidence-limits-attention-activity-7423998856067158016-5eEw?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABQcLRYBpixJh97vLdn9NOfC598KCRzBG6k" style="color:#0000FF !important; text-decoration-color:#0000FF !important;">Linkedin</a></small>
 </div>
 
 <div style="margin:0 0 1.25rem 0;">
-<strong>Cross-learning and identification in information experiments</strong><br>
-<small>(with <a href="https://julius-schoelkopf.com/">Julius Schölkopf</a>)</small><br>
+<strong>▶&nbsp; Motivated inflation expectations</strong><br>
+<small>(with <a href="https://sites.google.com/view/ccornand/">Camille Cornand</a>, <a href="https://sites.socsci.uci.edu/~duffy/">John Duffy</a>, and <a href="https://www.tu.berlin/en/macroeconomics/team/prof-dr-frank-heinemann">Frank Heinemann</a>)</small><br>
+<small>(Submitted as a Registered Report)</small><br>
+<small><a href="https://www.socialscienceregistry.org/trials/20059/history/331263" style="color:#0000FF !important; text-decoration-color:#0000FF !important;">PAP</a></small>
+</div>
+
+<div style="margin:0 0 1.25rem 0;">
+<strong>▶&nbsp; Measuring inflation expectations in high-inflation regimes</strong><br>
+<small>(with <a href="https://sites.google.com/view/emrehanaktug/home">Emrehan Aktuğ</a>, <a href="https://sites.google.com/site/eremates/">Erem Ateşağaoğlu</a>, <a href="https://sites.google.com/site/ogoldfayn/">Olga Goldfayn-Frank</a>, <a href="https://sites.google.com/view/pascalkieren">Pascal Kieren</a>, <a href="https://web.bogazici.edu.tr/saltoglu/">Burak Saltoğlu</a>, and <a href="https://www.awi.uni-heidelberg.de/en/professorships/behavioral-finance-and-contract-theory/prof-dr-stefan-trautmann">Stefan Trautmann</a>)</small><br>
 <small>(draft available upon request)</small>
 </div>
 
 <div style="margin:0 0 1.25rem 0;">
-<strong>Measuring inflation expectations in high-inflation regimes</strong><br>
-<small>(with <a href="https://sites.google.com/view/emrehanaktug/home">Emrehan Aktuğ</a>, <a href="https://sites.google.com/site/eremates/">Erem Ateşağaoğlu</a>, <a href="https://sites.google.com/site/ogoldfayn/">Olga Goldfayn-Frank</a>, <a href="https://sites.google.com/view/pascalkieren">Pascal Kieren</a>, <a href="https://web.bogazici.edu.tr/saltoglu/">Burak Saltoğlu</a>, and <a href="https://www.awi.uni-heidelberg.de/en/professorships/behavioral-finance-and-contract-theory/prof-dr-stefan-trautmann">Stefan Trautmann</a>)</small><br>
+<strong>▶&nbsp; Cross-learning and identification in information experiments</strong><br>
+<small>(with <a href="https://julius-schoelkopf.com/">Julius Schölkopf</a>)</small><br>
 <small>(draft available upon request)</small>
 </div>
